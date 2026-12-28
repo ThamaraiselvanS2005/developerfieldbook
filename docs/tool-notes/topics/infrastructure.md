@@ -4,7 +4,7 @@
 
 [Toolkit home](../../../README.md) · [All tool notes](../catalog-index.md)
 
-114 practical notes, grouped by topic and sorted by name.
+115 practical notes, grouped by topic and sorted by name.
 
 ## Cloud
 
@@ -62,6 +62,7 @@
 - [Please](../catalog/please.md)
 - [SCons](../catalog/scons.md)
 - [Woodpecker CI](../catalog/woodpecker-ci.md)
+- [Zipline](../catalog/zipline.md)
 
 ## Release
 

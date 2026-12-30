@@ -4,7 +4,7 @@
 
 [Toolkit home](../../../README.md) · [All tool notes](../catalog-index.md)
 
-79 practical notes, grouped by topic and sorted by name.
+80 practical notes, grouped by topic and sorted by name.
 
 ## Game development
 
@@ -49,6 +49,7 @@
 - [SVGOMG](../catalog/svgomg.md)
 - [Sweet Home 3D](../catalog/sweet-home-3d.md)
 - [vvvv gamma](../catalog/vvvv-gamma.md)
+- [WebGPU storm clouds](../catalog/webgpu-storm-clouds.md)
 - [Wings 3D](../catalog/wings-3d.md)
 
 ## Creative

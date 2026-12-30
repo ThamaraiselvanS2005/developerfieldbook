@@ -17,5 +17,5 @@ Browse 992 standalone notes. Each note links to an official source and includes 
 | ☁️ [Cloud, DevOps, and reliability](topics/infrastructure.md) | 115 |
 | 📋 [Agile, Waterfall, and project planning](topics/planning.md) | 77 |
 | 🏛️ [System design and hardware](topics/design.md) | 43 |
-| 🎮 [Games, graphics, and audio](topics/creative.md) | 79 |
+| 🎮 [Games, graphics, and audio](topics/creative.md) | 80 |
 | 🎓 [Learning and documentation](topics/learning.md) | 50 |

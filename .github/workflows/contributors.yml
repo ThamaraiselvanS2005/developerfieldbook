@@ -1,0 +1,45 @@
+name: Update README contributors
+
+# Runs after every merge into main and redraws the round avatars shown at the
+# end of README.md. main only accepts reviewed pull requests, so the picture
+# lives on its own "contributors" branch, which holds nothing else.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: readme-contributors
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Draw the contributors
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -I .github/scripts/update_contributors.py "$RUNNER_TEMP/contributors.svg"
+
+      - name: Publish the picture if it changed
+        run: |
+          if git fetch --depth 1 origin contributors && git show FETCH_HEAD:contributors.svg | cmp -s - "$RUNNER_TEMP/contributors.svg"; then
+            echo "The picture is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan contributors
+          cp "$RUNNER_TEMP/contributors.svg" contributors.svg
+          git add contributors.svg
+          git commit -m "Update contributors"
+          git push --force origin contributors

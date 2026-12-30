@@ -4,7 +4,7 @@
 
 [Toolkit home](../../README.md) · [Featured guides](README.md) · [Tool directory](../tool-directory.md)
 
-Browse 992 standalone notes. Each note links to an official source and includes a small exercise to try.
+Browse 993 standalone notes. Each note links to an official source and includes a small exercise to try.
 
 | Topic | Notes |
 | --- | ---: |

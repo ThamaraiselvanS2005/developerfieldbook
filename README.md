@@ -306,3 +306,7 @@ These are UniqueOSS projects, not independent recommendations: [PermissionProof]
 Open an issue or pull request with the tool’s official link, a specific use case, platforms, free limits, paid trigger, and the date checked. Name the currency, region and billing basis for prices. Disclose affiliation. No referral links, paid placement, copied descriptions, or claims that a tool is free forever. Vendor tools and assets keep their own terms. This guide is independent and does not endorse a provider.
 
 Maintained by [UniqueOSS](https://uniqueoss.com/). The topic-first layout was inspired by [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know); the Toolkit’s guides and comparisons are its own.
+
+## Contributors
+
+<a href="https://github.com/uniqueopensource/developerfieldbook/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/developerfieldbook/contributors/contributors.svg" alt="Round avatars of everyone who contributed to this handbook"></a>
